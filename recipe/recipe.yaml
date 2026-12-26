@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.2"
+  version: "0.1.4"
 
 package:
   name: mutt-language-server
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/m/mutt-language-server/mutt_language_server-${{ version }}.tar.gz
-  sha256: 632b97f9faf686f6a35b25086c5a530c2d93ed09305cfb904b85f165ec7d5d9d
+  sha256: 72d41e4a1a250910fcf62c701e8a99593558c9111fb33037297a1214352e0f09
 
 build:
   number: 0
